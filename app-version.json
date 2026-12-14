@@ -1,0 +1,12 @@
+{
+  "android": {
+    "minimum": "2.0.0",
+    "latest": "2.0.0",
+    "store": "https://play.google.com/store/apps/details?id=com.quranunlocker.app"
+  },
+  "ios": {
+    "minimum": "2.0.0",
+    "latest": "2.0.0",
+    "store": ""
+  }
+}

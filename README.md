@@ -1,6 +1,6 @@
-# QuranUnlocker website
+# Intizar website
 
-The public pages of the QuranUnlocker app, served by Vercel:
+The public pages of the Intizar app, served by Vercel:
 
 - `/privacy` the privacy policy
 - `/terms` the terms of use

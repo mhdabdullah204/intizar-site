@@ -1,20 +1,79 @@
-:root{--page:#f6f3ec;--card:#fffdf8;--ink:#17302a;--soft:#4c5f59;--line:#e3ddd0;--green:#1f6b57}
+:root{
+  --cream:#f6efe4;--card:#fffcf7;--ink:#2b211c;--soft:#6e5f55;--muted:#a3948a;
+  --espresso:#3a2a22;--peach:#dc8f66;--clay:#a4684a;--line:#e9dccb;--sand:#ede1d0;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --arabic:"Noto Naskh Arabic","Geeza Pro","Traditional Arabic","Amiri",var(--serif);
+}
 *{box-sizing:border-box}
-body{margin:0;background:var(--page);color:var(--ink);font:17px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
-header{padding:22px 24px;border-bottom:1px solid var(--line);background:var(--card)}
-header a{color:var(--ink);text-decoration:none;font-weight:700;font-size:19px}
-nav{float:right;font-size:15px}nav a{font-weight:500;margin-left:18px;color:var(--soft)}
-main{max-width:720px;margin:0 auto;padding:34px 24px 80px}
-h1{font-size:32px;line-height:1.2;margin:0 0 4px;letter-spacing:-.4px}
-h2{font-size:21px;margin:38px 0 8px;color:var(--green)}
-h3{font-size:17px;margin:22px 0 4px}
-p,li{color:var(--soft)}strong{color:var(--ink)}
-a{color:var(--green)}
-ul{padding-left:22px}li{margin-bottom:7px}
-.date{color:var(--soft);font-size:15px;margin:0 0 26px}
-.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 22px;margin:18px 0}
-.links a{display:block;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 22px;margin:12px 0;text-decoration:none;color:var(--ink);font-weight:600}
-.links span{display:block;font-weight:400;color:var(--soft);font-size:15px}
-footer{max-width:720px;margin:0 auto;padding:0 24px 50px;color:var(--soft);font-size:14px}
-table{border-collapse:collapse;width:100%;margin:10px 0}td,th{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top;color:var(--soft);font-size:16px}th{color:var(--ink)}
-@media(max-width:560px){nav{float:none;display:block;margin-top:8px}nav a{margin:0 16px 0 0}}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;color:var(--ink);font:17px/1.72 var(--sans);
+  /* The logo's cream, with its peach light in two corners */
+  background:
+    radial-gradient(60% 46% at 96% 0%,rgba(220,143,102,.55),rgba(220,143,102,.16) 48%,rgba(220,143,102,0) 100%),
+    radial-gradient(55% 36% at 0% 100%,rgba(220,143,102,.30),rgba(220,143,102,0) 100%),
+    var(--cream);
+  background-attachment:fixed;min-height:100vh;
+}
+a{color:var(--clay);text-underline-offset:3px}
+a:hover{color:var(--espresso)}
+
+/* The bar along the top: the mark, the name in both writings, the pages */
+header{
+  display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  max-width:980px;margin:0 auto;padding:22px 24px 10px;
+}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--espresso)}
+.brand img{width:38px;height:37px;display:block}
+.brand b{font:600 24px/1 var(--serif);letter-spacing:.2px}
+.brand i{font:400 22px/1 var(--arabic);font-style:normal;opacity:.8;padding-inline-start:12px;border-inline-start:1.5px solid rgba(58,42,34,.22)}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{font-size:15px;font-weight:500;color:var(--soft);text-decoration:none;padding:7px 13px;border-radius:999px}
+nav a:hover{background:rgba(58,42,34,.07);color:var(--espresso)}
+
+/* A page of words: one calm sheet in the middle */
+main{max-width:780px;margin:22px auto 0;padding:0 18px 70px}
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:30px;padding:44px 46px 40px;box-shadow:0 20px 50px -30px rgba(58,42,34,.35)}
+h1{font:600 40px/1.15 var(--serif);letter-spacing:-.4px;margin:0 0 6px;color:var(--espresso)}
+h2{font:600 23px/1.3 var(--serif);margin:42px 0 8px;color:var(--espresso);padding-top:22px;border-top:1px solid var(--line)}
+h3{font:600 17px/1.4 var(--sans);margin:24px 0 4px;color:var(--ink)}
+p,li{color:var(--soft)}
+strong{color:var(--ink);font-weight:600}
+ul{padding-left:22px}li{margin-bottom:7px}li::marker{color:var(--peach)}
+.date{color:var(--muted);font-size:15px;margin:0 0 26px}
+.box{background:var(--cream);border:1px solid var(--line);border-radius:20px;padding:18px 22px;margin:20px 0}
+.box p{margin:0}
+table{border-collapse:collapse;width:100%;margin:12px 0}
+td,th{border-bottom:1px solid var(--line);padding:10px 8px;text-align:left;vertical-align:top;color:var(--soft);font-size:16px}
+th{color:var(--ink);font-weight:600}
+
+/* The first page */
+.hero{text-align:center;padding:34px 20px 8px}
+.hero img{width:112px;height:110px}
+.hero h1{font-size:58px;margin:18px 0 0}
+.hero .ar{font:400 40px/1.5 var(--arabic);color:var(--espresso);opacity:.86;margin:0}
+.rule{width:40px;height:2px;border-radius:1px;background:rgba(58,42,34,.28);margin:18px auto 20px}
+.tag{font:600 13px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--soft);margin:0}
+.tag-ar{font:400 21px/1.6 var(--arabic);color:var(--soft);margin:6px 0 0}
+.lead{max-width:560px;margin:26px auto 0;font-size:18px}
+.play{display:inline-block;margin:28px 0 6px;padding:15px 30px;border-radius:999px;background:var(--espresso);color:#fff;font-weight:600;text-decoration:none}
+.play:hover{background:#2e201a;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:940px;margin:44px auto 0;padding:0 18px}
+.grid div{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:22px 22px 20px}
+.grid b{display:block;font:600 19px/1.3 var(--serif);color:var(--espresso);margin-bottom:4px}
+.grid span{color:var(--soft);font-size:15.5px;line-height:1.55;display:block}
+.links{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:940px;margin:14px auto 0;padding:0 18px 70px}
+.links a{display:block;background:rgba(255,252,247,.6);border:1px solid var(--line);border-radius:24px;padding:18px 22px;text-decoration:none;color:var(--espresso);font-weight:600}
+.links a:hover{background:var(--card)}
+.links span{display:block;font-weight:400;color:var(--soft);font-size:15px;line-height:1.5;margin-top:2px}
+
+footer{max-width:780px;margin:0 auto;padding:0 24px 46px;color:var(--muted);font-size:14px;text-align:center}
+footer a{color:var(--soft)}
+
+@media(max-width:760px){
+  .grid,.links{grid-template-columns:1fr}
+  .sheet{padding:30px 24px 28px;border-radius:26px}
+  h1{font-size:32px}.hero h1{font-size:46px}.hero .ar{font-size:34px}
+  header{justify-content:center}
+}
